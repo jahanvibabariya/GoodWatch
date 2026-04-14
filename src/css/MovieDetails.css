@@ -1,0 +1,292 @@
+.movie-details {
+  position: relative;
+  min-height: 100vh;
+  color: white;
+}
+
+.movie-backdrop {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 500px;
+  background-size: cover;
+  background-position: center;
+  z-index: 0;
+}
+
+.backdrop-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.6), rgba(20, 20, 20, 1));
+}
+
+.movie-content {
+  position: relative;
+  z-index: 1;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 20px 40px;
+  display: flex;
+  gap: 40px;
+}
+
+.movie-poster-section {
+  flex-shrink: 0;
+}
+
+.movie-poster-large {
+  width: 300px;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.movie-info-section {
+  flex: 1;
+  color: #fff;
+}
+
+.movie-title {
+  font-size: 48px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.movie-tagline {
+  font-size: 18px;
+  font-style: italic;
+  color: #aaa;
+  margin-bottom: 20px;
+}
+
+.movie-meta {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+.meta-item {
+  padding: 5px 15px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+}
+
+.rating-section {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 30px;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+
+.rating-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.rating-label {
+  font-weight: 600;
+  min-width: 120px;
+}
+
+.rating-value {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.action-btn {
+  padding: 12px 24px;
+  border: 2px solid #fff;
+  background: transparent;
+  color: #fff;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s;
+}
+
+.action-btn:hover {
+  background: #fff;
+  color: #000;
+  transform: translateY(-2px);
+}
+
+.action-btn.active {
+  background: #667eea;
+  border-color: #667eea;
+}
+
+.movie-overview {
+  margin-bottom: 30px;
+}
+
+.movie-overview h2 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.movie-overview p {
+  line-height: 1.8;
+  font-size: 16px;
+  color: #ddd;
+}
+
+.movie-details-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.detail-item {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 15px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+}
+
+.detail-item strong {
+  color: #667eea;
+  font-size: 14px;
+}
+
+.detail-item span {
+  font-size: 16px;
+}
+
+.cast-section {
+  margin-bottom: 30px;
+}
+
+.cast-section h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.cast-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 20px;
+}
+
+.cast-item {
+  text-align: center;
+}
+
+.cast-item img,
+.no-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666;
+}
+
+.cast-info {
+  margin-top: 10px;
+}
+
+.actor-name {
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.character-name {
+  font-size: 14px;
+  color: #aaa;
+}
+
+.streaming-section {
+  margin-bottom: 30px;
+}
+
+.streaming-section h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.streaming-providers {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.provider-item img {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+}
+
+.reviews-section {
+  margin-top: 40px;
+}
+
+.reviews-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.reviews-header h2 {
+  font-size: 24px;
+}
+
+.write-review-btn {
+  padding: 10px 20px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.write-review-btn:hover {
+  background: #5568d3;
+}
+
+@media (max-width: 768px) {
+  .movie-content {
+    flex-direction: column;
+  }
+
+  .movie-poster-large {
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;
+  }
+
+  .movie-title {
+    font-size: 32px;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+  }
+}

@@ -1,2 +1,3 @@
 # GoodWatch
-Movie Information and Review System
+
+Movie Information and Review System built with React + Vite frontend and Node.js + Express backend.

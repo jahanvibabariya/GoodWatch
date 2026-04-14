@@ -1,0 +1,28 @@
+services:
+  mongo:
+    image: mongo:7
+    container_name: goodwatch-mongo
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+
+  backend:
+    build:
+      context: ./backend
+    container_name: goodwatch-backend
+    restart: unless-stopped
+    depends_on:
+      - mongo
+    environment:
+      PORT: 5001
+      MONGODB_URI: mongodb://mongo:27017/goodwatch
+      JWT_SECRET: change_me_for_production
+      CLIENT_URL: http://localhost:5173
+      NODE_ENV: development
+    ports:
+      - "5001:5001"
+
+volumes:
+  mongo_data:
